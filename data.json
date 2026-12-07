@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:27:38Z",
+  "generated_at": "2026-12-07T16:03:04Z",
   "giveaways": [
     {
       "id": 3869,
@@ -11,18 +11,6 @@
       "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-10 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3825,
-      "title": "MAFIA HOTEL (Epic Games) Giveaway",
-      "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
-      "worth": "$1.99",
-      "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6add376bc36a0.jpg",
-      "url": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-07 23:59:00",
       "type": "game"
     }
   ]
