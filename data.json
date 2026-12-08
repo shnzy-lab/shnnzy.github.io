@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-07T16:03:04Z",
+  "generated_at": "2026-12-08T05:01:52Z",
   "giveaways": [
+    {
+      "id": 3874,
+      "title": "Zi (Epic Games) Giveaway",
+      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
+      "worth": "$8.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b16def33d391.jpg",
+      "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-14 23:59:00",
+      "type": "game"
+    },
+    {
+      "id": 3873,
+      "title": "Julai (Epic Games) Giveaway",
+      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
+      "worth": "$8.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b16dd6860538.jpg",
+      "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-14 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3869,
       "title": "Strange Antiquities (Epic Games) Giveaway",
