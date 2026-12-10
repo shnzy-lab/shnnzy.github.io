@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-10T05:32:40Z",
+  "generated_at": "2026-12-10T21:23:19Z",
   "giveaways": [
+    {
+      "id": 3879,
+      "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+      "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
+      "worth": "$39.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b1acda17369a.jpg",
+      "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-17 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3877,
       "title": "PInlody Midnight Gold (Epic Games) Giveaway",
@@ -59,18 +71,6 @@
       "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-14 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3869,
-      "title": "Strange Antiquities (Epic Games) Giveaway",
-      "description": "Grab Strange Antiquities for free on the Epic Games Store this week! A cozy 2D simulation game where you become the custodian of a shop filled with mysterious antiquities. Don't miss it!",
-      "worth": "$17.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b119210cd1c2.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b119210cd1c2.jpg",
-      "url": "https://www.gamerpower.com/open/strange-antiquities-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-10 23:59:00",
       "type": "game"
     }
   ]
