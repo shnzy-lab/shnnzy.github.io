@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-14T12:58:34Z",
+  "generated_at": "2026-12-15T10:44:10Z",
   "giveaways": [
+    {
+      "id": 3886,
+      "title": "Bunnyhop (Epic Games) Giveaway",
+      "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 31, 2026, so don't let this one hop away!",
+      "worth": "$4.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b207153c5fa5.jpg",
+      "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-31 23:59:00",
+      "type": "game"
+    },
+    {
+      "id": 3843,
+      "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+      "description": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
+      "worth": "$6.99",
+      "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6aeb27dbc0e38.jpg",
+      "url": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+      "platforms": "PC, Steam",
+      "end_date": "2026-12-15 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3879,
       "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
@@ -35,30 +59,6 @@
       "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-09 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3874,
-      "title": "Zi (Epic Games) Giveaway",
-      "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
-      "worth": "$8.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b16def33d391.jpg",
-      "url": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-14 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3873,
-      "title": "Julai (Epic Games) Giveaway",
-      "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-      "worth": "$8.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b16dd6860538.jpg",
-      "url": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-14 23:59:00",
       "type": "game"
     }
   ]
