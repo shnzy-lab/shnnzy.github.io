@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-17T16:19:25Z",
+  "generated_at": "2026-12-17T20:42:02Z",
   "giveaways": [
+    {
+      "id": 3889,
+      "title": "The Dark Meadow (Mobile) Giveaway",
+      "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
+      "worth": "$5.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b24205b9fe591.jpg",
+      "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+      "platforms": "Epic Games Store, Android, iOS",
+      "end_date": "2026-12-24 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3888,
       "title": "My Time at Sandrock (Epic Games) Giveaway",
@@ -35,18 +47,6 @@
       "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-31 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3879,
-      "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
-      "description": "Set sail into this giveaway and grab Skull and Bones Deluxe Edition for FREE on the Epic Games Store! Skull and Bones Deluxe Edition is a popular open-world pirate action RPG from Ubisoft! Don´t miss it!",
-      "worth": "$39.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b1acda17369a.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b1acda17369a.jpg",
-      "url": "https://www.gamerpower.com/open/skull-and-bones-deluxe-edition-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-17 23:59:00",
       "type": "game"
     },
     {
