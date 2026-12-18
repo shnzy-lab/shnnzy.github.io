@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-18T10:45:05Z",
+  "generated_at": "2026-12-18T16:30:25Z",
   "giveaways": [
+    {
+      "id": 3895,
+      "title": "PlateUp! (Epic Games) Giveaway",
+      "description": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
+      "worth": "$19.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b255922cf6b2.jpg",
+      "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-19 23:59:00",
+      "type": "game"
+    },
+    {
+      "id": 3894,
+      "title": "Circle Empires (GOG) Giveaway",
+      "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
+      "worth": "$8.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b253db08cc1f.jpg",
+      "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+      "platforms": "PC, GOG",
+      "end_date": "2026-12-21 23:59:00",
+      "type": "game"
+    },
+    {
+      "id": 2994,
+      "title": "Breathedge (Steam) Key Giveaway",
+      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
+      "worth": "$24.99",
+      "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
+      "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+      "platforms": "PC, Steam",
+      "end_date": "2026-12-19 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3889,
       "title": "The Dark Meadow (Mobile) Giveaway",
@@ -11,18 +47,6 @@
       "url": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
       "platforms": "Epic Games Store, Android, iOS",
       "end_date": "2026-12-24 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3888,
-      "title": "My Time at Sandrock (Epic Games) Giveaway",
-      "description": "Pack your bags for the desert, Builder! My Time at Sandrock is free to keep on the Epic Games Store for just 24 hours as part of the holiday mystery games, so do not sleep on this one! My Time at Sandrock is sequel to My Time at Portia. Gather resources, craft machines, grow crops, befriend the locals, and defend Sandrock from monsters and sandstorms in this cozy life-sim RPG.",
-      "worth": "$39.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b24080c80934.jpg",
-      "url": "https://www.gamerpower.com/open/my-time-at-sandrock-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-18 23:59:00",
       "type": "game"
     },
     {
