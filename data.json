@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-19T15:43:00Z",
+  "generated_at": "2026-12-19T19:20:25Z",
   "giveaways": [
+    {
+      "id": 3899,
+      "title": "1000xRESIST (Epic Games) Giveaway",
+      "description": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
+      "worth": "$19.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b26ab3809a03.jpg",
+      "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-20 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3896,
       "title": "Vampire Party (Steam) Giveaway",
@@ -14,18 +26,6 @@
       "type": "game"
     },
     {
-      "id": 3895,
-      "title": "PlateUp! (Epic Games) Giveaway",
-      "description": "PlateUp! is today's Epic holiday mystery game, and it's free to keep on the Epic Games Store for the next 24 hours. Run a restaurant solo or with up to three friends..",
-      "worth": "$19.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b255922cf6b2.jpg",
-      "url": "https://www.gamerpower.com/open/plateup-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-19 23:59:00",
-      "type": "game"
-    },
-    {
       "id": 3894,
       "title": "Circle Empires (GOG) Giveaway",
       "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
@@ -35,18 +35,6 @@
       "url": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
       "platforms": "PC, GOG",
       "end_date": "2026-12-21 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 2994,
-      "title": "Breathedge (Steam) Key Giveaway",
-      "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
-      "worth": "$24.99",
-      "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6747512096284.jpg",
-      "url": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
-      "platforms": "PC, Steam",
-      "end_date": "2026-12-19 23:59:00",
       "type": "game"
     },
     {
