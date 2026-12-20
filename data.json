@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-20T13:05:07Z",
+  "generated_at": "2026-12-20T17:46:54Z",
   "giveaways": [
+    {
+      "id": 3901,
+      "title": "Graveyard Keeper (Epic Games) Giveaway",
+      "description": "Running a medieval graveyard sounds peaceful until the bodies start piling up. Graveyard Keeper is free on the Epic Games Store for 24 hours, and it's a management sim where you build up your cemetery, gather resources, craft items and explore dungeons. Don´t miss it!",
+      "worth": "$19.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b27fc3faeadd.jpg",
+      "url": "https://www.gamerpower.com/open/graveyard-keeper-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-21 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3900,
       "title": "Bebok Invasion (Xbox) Giveaway",
@@ -11,30 +23,6 @@
       "url": "https://www.gamerpower.com/open/bebok-invasion-xbox-giveaway",
       "platforms": "PC, Xbox Series X|S, Xbox One",
       "end_date": "N/A",
-      "type": "game"
-    },
-    {
-      "id": 3899,
-      "title": "1000xRESIST (Epic Games) Giveaway",
-      "description": "1000xRESIST is today's Epic mystery game, and it's free to keep for the next 24 hours. You play Watcher, serving the immortal ALLMOTHER in an underground society built after an alien disease wiped out humanity.",
-      "worth": "$19.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b26ab3809a03.jpg",
-      "url": "https://www.gamerpower.com/open/1000xresist-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-20 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3896,
-      "title": "Vampire Party (Steam) Giveaway",
-      "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
-      "worth": "$1.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b256a77eb1bf.jpg",
-      "url": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-      "platforms": "PC, Steam",
-      "end_date": "2026-12-20 23:59:00",
       "type": "game"
     },
     {
