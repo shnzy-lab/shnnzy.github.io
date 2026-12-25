@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-25T08:41:57Z",
+  "generated_at": "2026-12-25T15:59:41Z",
   "giveaways": [
+    {
+      "id": 3910,
+      "title": "Memoria (GOG) Giveaway",
+      "description": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
+      "worth": "$19.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b2e7f484d570.jpg",
+      "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+      "platforms": "PC, GOG",
+      "end_date": "2026-12-28 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3909,
       "title": "Calico (Mobile) Giveaway",
