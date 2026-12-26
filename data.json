@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-26T14:27:38Z",
+  "generated_at": "2026-12-26T19:02:26Z",
   "giveaways": [
+    {
+      "id": 3917,
+      "title": "UNBEATABLE (Epic Games) Giveaway",
+      "description": "Music is illegal in UNBEATABLE and it's free on the Epic Games Store for 24 hours. You play as Beat on the run with her band hitting notes in rhythm battles and exploring a hand-drawn anime-style world between gigs. Claim it before December 27 and it's yours to keep.",
+      "worth": "$27.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b2fe5aef27a2.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b2fe5aef27a2.jpg",
+      "url": "https://www.gamerpower.com/open/unbeatable-epic-games-giveaway",
+      "platforms": "PC, Epic Games Store",
+      "end_date": "2026-12-27 23:59:00",
+      "type": "game"
+    },
     {
       "id": 3555,
       "title": "Together After Dark (Epic Games) Giveaway",
@@ -23,18 +35,6 @@
       "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
       "end_date": "2026-12-29 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3183,
-      "title": "DEATHLOOP (Epic Games) Giveaway",
-      "description": "Are you ready to brake the loop? Score DEATHLOOP for free on Epic Games Store! DEATHLOOP is a popular first person shooter from Arkane Lyon, the studio behind Dishonored.",
-      "worth": "$59.99",
-      "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6841b32328955.jpg",
-      "url": "https://www.gamerpower.com/open/deathloop-epic-games-giveaway",
-      "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-26 23:59:00",
       "type": "game"
     },
     {
