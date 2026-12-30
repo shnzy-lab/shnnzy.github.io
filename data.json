@@ -1,16 +1,28 @@
 {
-  "generated_at": "2026-12-30T11:06:32Z",
+  "generated_at": "2026-12-30T18:27:18Z",
   "giveaways": [
     {
-      "id": 3920,
-      "title": "The Survivalists (Epic Games) Giveaway",
-      "description": "The Survivalists is a co-op survival adventure from the makers of The Escapists, and it's free on the Epic Games Store for 24 hours. Explore a procedurally generated island, build a base, craft tools and train monkeys to help you survive. Claim it before December 30 and it's yours to keep.",
-      "worth": "$24.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b33da71e62f7.jpg",
-      "url": "https://www.gamerpower.com/open/the-survivalists-epic-games-giveaway",
+      "id": 3922,
+      "title": "Another Crab's Treasure (Epic Games) Giveaway",
+      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
+      "worth": "$29.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b352b122c532.jpg",
+      "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-30 23:59:00",
+      "end_date": "2026-12-31 23:59:00",
+      "type": "game"
+    },
+    {
+      "id": 3921,
+      "title": "Anna's Quest (GOG) Giveaway",
+      "description": "Anna's Quest is a hand-drawn point-and-click adventure, and it's free on GOG right now. Anna has a long journey home through a dark fairytale world full of puzzles. Claim it before January 2, 2027 and it's yours to keep, DRM-free.",
+      "worth": "$19.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b3510a9390fa.jpg",
+      "url": "https://www.gamerpower.com/open/annas-quest-gog-giveaway",
+      "platforms": "PC, GOG",
+      "end_date": "2027-01-02 23:59:00",
       "type": "game"
     },
     {
