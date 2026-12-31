@@ -1,16 +1,28 @@
 {
-  "generated_at": "2026-12-31T13:25:13Z",
+  "generated_at": "2026-12-31T20:38:49Z",
   "giveaways": [
     {
-      "id": 3922,
-      "title": "Another Crab's Treasure (Epic Games) Giveaway",
-      "description": "Another Crab's Treasure turns a hermit crab's money trouble into a colourful soulslike adventure under the sea. It's free on the Epic Games Store for 24 hours, so grab it before December 31! As Kril, you'll dodge, parry and whack through a polluted ocean to buy back your home.",
+      "id": 3924,
+      "title": "Mark of the Deep (Mobile) Giveaway",
+      "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to keep on mobile.",
+      "worth": "$19.99",
+      "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b3683c6f3c55.jpg",
+      "url": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+      "platforms": "Epic Games Store, iOS, Android",
+      "end_date": "2027-01-07 23:59:00",
+      "type": "game"
+    },
+    {
+      "id": 3923,
+      "title": "PAYDAY 3 (Epic Games) Giveaway",
+      "description": "The heist is back on. PAYDAY 3 is free to keep on the Epic Games Store for a week, so grab your crew and claim it before January 7. Plan the job and pull off co-op robberies with up to three friends, just try not to trip the alarm on your way out.",
       "worth": "$29.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b352b122c532.jpg",
-      "url": "https://www.gamerpower.com/open/another-crabs-treasure-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
+      "thumbnail": "https://www.gamerpower.com/offers/1/6b367c9252a53.jpg",
+      "url": "https://www.gamerpower.com/open/payday-3-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
-      "end_date": "2026-12-31 23:59:00",
+      "end_date": "2027-01-07 23:59:00",
       "type": "game"
     },
     {
@@ -47,18 +59,6 @@
       "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
       "platforms": "PC, Epic Games Store",
       "end_date": "2027-01-02 23:59:00",
-      "type": "game"
-    },
-    {
-      "id": 3909,
-      "title": "Calico (Mobile) Giveaway",
-      "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
-      "worth": "$11.99",
-      "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-      "thumbnail": "https://www.gamerpower.com/offers/1/6b2d4400c38b7.jpg",
-      "url": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-      "platforms": "Epic Games Store, Android, iOS",
-      "end_date": "2026-12-31 23:59:00",
       "type": "game"
     },
     {
